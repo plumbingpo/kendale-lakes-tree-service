@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kendalelakestreeservice.com/sitemap.xml
